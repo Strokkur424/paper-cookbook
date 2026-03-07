@@ -4,7 +4,7 @@ A git repository containing examples on using the Paper API inside your plugins.
 
 ## Project structure
 
-Individual example plugins are contained inside the `/examples` folder. Their names are descriptive in
+Individual example plugins are contained inside the [`/examples`](/examples) folder. Their names are descriptive in
 the aspect they are showcasing.
 
 To get an overview of all project names (as expected by Gradle), you can run `./gradlew projects`.
