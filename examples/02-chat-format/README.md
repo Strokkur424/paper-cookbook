@@ -19,5 +19,5 @@ within [ChatFormatExample.java](src/main/java/net/strokkur/paper/cookbook/chatfo
 
 ## Prerequisites
 
-In order to fully understand this example, it is recommended you check out the [event listeners](../event-listeners)
+In order to fully understand this example, it is recommended you check out the [event listeners](../01-event-listeners)
 example first!
