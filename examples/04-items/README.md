@@ -37,9 +37,8 @@ It is strongly recommended that you first understand [event listeners](../01-eve
 
 ### Broomstick
 
-![](../../.public/broomstick.mp4)
+https://github.com/user-attachments/assets/d43ba50d-2934-4cd9-846e-5b62bc81b97f
 
 ### Laser staff
 
-![](../../.public/laserstaff.mp4)
-
+https://github.com/user-attachments/assets/e5726b24-c85e-49b2-93d7-f21fff7b8de1
