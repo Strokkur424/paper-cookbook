@@ -22,17 +22,20 @@ java {
   toolchain.languageVersion = JavaLanguageVersion.of(21)
 }
 
+paperPluginYaml {
+  apiVersion = libs.versions.minecraft
+  author = projectExtension.author
+  contributors = projectExtension.contributors
+  description = projectExtension.description
+}
+
 afterEvaluate {
   if (projectExtension.description.isPresent) {
     description = projectExtension.description.get()
   }
 
   paperPluginYaml {
-    apiVersion = libs.versions.minecraft
     main = "${project.group}.${projectExtension.id.get().lowercase()}.${projectExtension.id.get()}Example"
-    author = projectExtension.author
-    contributors = projectExtension.contributors
-    description = projectExtension.description
   }
 }
 

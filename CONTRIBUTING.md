@@ -24,18 +24,24 @@ plugins {
   id("common-java")
 }
 
-// A description for this example
-description = "This is an example description."
-
-// This is the name of the example. It is also what denotes the path
-// to the example's main plugin file, which will always point towards
-// `net.strokkur.paper.cookbook.<lowercasedid>.<NormalId>Example`.
-example.id = "ExampleId"
-// If you want to, you can add yourself as the author of this example.
-paperPluginYaml.author = "Strokkur24"
+// Block containing data for the example
+example {
+  // The name of the example. It is also what denotes the path
+  // to the example's main plugin file, which will always point towards
+  // `net.strokkur.paper.cookbook.<lowercasedid>.<NormalId>Example`.
+  id = "ExampleId"
+  // A description for this example
+  description = "This is an example description."
+  // If you want to, you can add yourself as the author of this example.
+  author = "Strokkur24"
+}
 ```
 
-Now, create a new folder `src/main/java` and put the plugin main file as
+Next, you should add a `README.md` file into the new example folder. This file
+has the purpose of being a general overview of what the example does and any additional notes.
+It should also link to any official documentations or Javadocs.
+
+Finally, create a new folder `src/main/java` and put the plugin main file as
 `net.strokkur.paper.cookbook.<lowercasedid>.<NormalId>Example.java`. This is the
 class which should extend `JavaPlugin`.
 
@@ -47,7 +53,10 @@ additionally add yourself to the list of contributors for the edited example(s),
 contained inside the example's `build.gradle.kts` file
 
 ```kts
-paperPluginYaml.contributors = listOf("other_contributor", "other_contributor", "your_name")
+example {
+  //                                                              add yourself at the end
+  contributors = listOf("other_contributor", "other_contributor", "your_name")
+}
 ```
 
 ## Code style guidelines
@@ -107,5 +116,6 @@ paperPluginYaml.contributors = listOf("other_contributor", "other_contributor", 
     a good fit for this repository in the first place.
 
 ## Additional questions
-For any additional questions regarding specific implementation of an example, comment under the issue you want
-to contribute to.
+
+For any additional questions regarding specific implementation of an example, comment your question under the issue
+you want to contribute to.
