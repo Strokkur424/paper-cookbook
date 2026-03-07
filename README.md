@@ -10,9 +10,15 @@ the aspect they are showcasing.
 To get an overview of all project names (as expected by Gradle), you can run `./gradlew projects`.
 
 To run an example plugin, use `./gradlew :project:runServer`. The project name can be found through
-the above-mentioned command, however it is typically just the folder name. For example, to run
-a test server for `event-listeners`, use `./gradlew :event-listeners:runServer`. You can join
-via the latest version through the IP `localhost`.
+the above-mentioned command, however it is typically just the folder name.
+
+For example, to run a test server for `event-listeners`, use this command:
+
+```bash
+./gradlew :event-listeners:runServer --console=plain
+```
+
+You can join that server using the latest Minecraft version and the IP `localhost`.
 
 ## Documentation
 
