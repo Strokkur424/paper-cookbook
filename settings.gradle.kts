@@ -5,6 +5,7 @@ plugins {
 rootProject.name = "paper-cookbook"
 
 rootDir.resolve("examples").listFiles().forEach {
-  include(it.name)
-  project(":${it.name}").projectDir = it
+  val name = it.name.substring(3);
+  include(name)
+  project(":$name").projectDir = it
 }

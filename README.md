@@ -20,6 +20,12 @@ For example, to run a test server for `event-listeners`, use this command:
 
 You can join that server using the latest Minecraft version and the IP `localhost`.
 
+### Order
+
+All examples are numbered. The order is defined based on knowledge required to understand the
+example. Some examples may use aspects already explained in a previous example without
+additional commentary (such as the use of events in later examples).
+
 ## Documentation
 
 Most classes inside an individual subproject have Javadocs or in-code comments added onto them. You can
