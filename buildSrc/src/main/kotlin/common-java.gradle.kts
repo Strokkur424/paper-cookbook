@@ -47,6 +47,7 @@ tasks {
 
   compileJava {
     options.release = 21
+    options.compilerArgs.add("-Xlint:deprecation")
   }
 }
 
