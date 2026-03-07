@@ -1,0 +1,15 @@
+[versions]
+paper-api = "1.21.11-R0.1-SNAPSHOT"
+paper = "1.21.11"
+
+run = "3.0.2"
+shadow = "9.3.2"
+paperweight = "2.0.0-beta.19"
+
+[libraries]
+paper-api = { module = "io.papermc.paper:paper-api", version.ref = "paper-api" }
+
+[plugins]
+run-paper = { id = "xyz.jpenilla.run-paper", version.ref = "run" }
+shadow = { id = "com.gradleup.shadow", version.ref = "shadow" }
+paperweight-userdev = { id = "io.papermc.paperweight.userdev", version.ref = "paperweight" }
