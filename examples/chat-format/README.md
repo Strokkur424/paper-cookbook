@@ -7,6 +7,11 @@ chat format, as seen in the screenshot below:
 
 Key for that is the [`ChatRenderer`](https://jd.papermc.io/paper/io/papermc/paper/chat/ChatRenderer.html)!
 
+In this example, we format chat using the following MiniMessage string:
+```xml
+<sender_head> <gold><sender></gold> <c:dark_gray>»</c> <message>
+```
+
 ## Plugin structure
 
 All code is contained

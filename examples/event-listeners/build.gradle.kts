@@ -2,7 +2,8 @@ plugins {
   id("common-java")
 }
 
-description = "Simple examples surrounding event listeners."
-
-example.id = "EventListeners"
-paperPluginYaml.author = "Strokkur24"
+example {
+  id = "EventListeners"
+  description = "Simple examples surrounding event listeners."
+  author = "Strokkur24"
+}
