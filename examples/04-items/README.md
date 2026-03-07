@@ -6,6 +6,9 @@ common abstract superclass, which helps reduce boilerplate for the individual it
 
 You can watch preview videos under the [preview section](#preview).
 
+The primary related Paper documentation page is
+the [data components API page](https://docs.papermc.io/paper/dev/data-component-api/).
+
 ## Plugin structure
 
 The plugin's main class is [ItemsExample.java](src/main/java/net/strokkur/paper/cookbook/items/ItemsExample.java).
