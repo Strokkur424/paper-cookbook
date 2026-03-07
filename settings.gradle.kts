@@ -3,3 +3,8 @@ plugins {
 }
 
 rootProject.name = "paper-cookbook"
+
+rootDir.resolve("examples").listFiles().forEach {
+  include(it.name)
+  project(":${it.name}").projectDir = it
+}
