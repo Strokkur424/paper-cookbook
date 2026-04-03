@@ -36,6 +36,9 @@ afterEvaluate {
 
   paperPluginYaml {
     main = "${project.group}.${projectExtension.id.get().lowercase()}.${projectExtension.id.get()}Example"
+    if (projectExtension.bootstrap.orElse(false).get()) {
+      bootstrapper = main.get() + "Bootstrap"
+    }
   }
 }
 
@@ -56,4 +59,5 @@ abstract class ProjectExtension @Inject constructor(objects: ObjectFactory) {
   val description: Property<String> = objects.property(String::class.java)
   val author: Property<String> = objects.property(String::class.java)
   val contributors: ListProperty<String> = objects.listProperty(String::class.java)
+  val bootstrap: Property<Boolean> = objects.property(Boolean::class.java)
 }
