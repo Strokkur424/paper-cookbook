@@ -4,7 +4,10 @@
       "sender",
       "content"
     ],
-    "translation_key": "%s %s"
+    "translation_key": "%s %s",
+    "style": {
+      "color": "#d1a7eb"
+    }
   },
   "narration": {
     "parameters": [
