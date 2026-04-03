@@ -1,0 +1,19 @@
+{
+  "chat": {
+    "parameters": [
+      "sender",
+      "content"
+    ],
+    "translation_key": "%s %s",
+    "style": {
+      "color": "#d1a7eb"
+    }
+  },
+  "narration": {
+    "parameters": [
+      "sender",
+      "content"
+    ],
+    "translation_key": "%s sent a staff message: %s"
+  }
+}
